@@ -67,6 +67,6 @@ Speech is transcribed locally by Whisper. An intent classifier works out what yo
 ## Follow along
 
 - TikTok / YouTube: **@MyAlfredAI**
-- Website: myalfredai.app (in progress)
+- Website: TBA
 
 This repo isn't a support channel. Questions are welcome in the comments on the videos.
